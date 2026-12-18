@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18 14:10",
+  "date": "2026-12-18 19:05",
   "source": "https://raw.githubusercontent.com/Baskerville42/outage-data-ua/main/data/odesa.json",
   "groups": {
     "1.1": [
@@ -15,17 +15,17 @@
       "off",
       "off",
       "off",
-      "on",
-      "on",
-      "on",
-      "on",
-      "on",
-      "on",
-      "maybe",
       "off",
       "off",
       "off",
       "maybe",
+      "on",
+      "on",
+      "maybe",
+      "off",
+      "maybe",
+      "on",
+      "on",
       "on"
     ],
     "1": [
@@ -41,17 +41,17 @@
       "off",
       "off",
       "off",
-      "on",
-      "on",
-      "on",
-      "on",
-      "on",
-      "on",
-      "maybe",
       "off",
       "off",
       "off",
       "maybe",
+      "on",
+      "on",
+      "maybe",
+      "off",
+      "maybe",
+      "on",
+      "on",
       "on"
     ],
     "1.2": [
@@ -103,8 +103,8 @@
       "off",
       "off",
       "off",
-      "off",
-      "maybe"
+      "maybe",
+      "on"
     ],
     "2": [
       "off",
@@ -129,8 +129,8 @@
       "off",
       "off",
       "off",
-      "off",
-      "maybe"
+      "maybe",
+      "on"
     ],
     "2.2": [
       "off",
@@ -182,7 +182,7 @@
       "on",
       "on",
       "off",
-      "maybe"
+      "off"
     ],
     "3": [
       "on",
@@ -208,7 +208,7 @@
       "on",
       "on",
       "off",
-      "maybe"
+      "off"
     ],
     "3.2": [
       "on",
@@ -233,8 +233,8 @@
       "on",
       "on",
       "on",
-      "off",
-      "maybe"
+      "on",
+      "on"
     ],
     "4.1": [
       "on",
@@ -260,7 +260,7 @@
       "on",
       "on",
       "off",
-      "maybe"
+      "off"
     ],
     "4": [
       "on",
@@ -286,7 +286,7 @@
       "on",
       "on",
       "off",
-      "maybe"
+      "off"
     ],
     "4.2": [
       "on",
@@ -304,15 +304,15 @@
       "off",
       "off",
       "off",
-      "maybe",
-      "on",
-      "on",
+      "off",
+      "off",
+      "off",
       "on",
       "on",
       "on",
       "on",
       "off",
-      "maybe"
+      "off"
     ],
     "5.1": [
       "on",
@@ -331,9 +331,9 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
-      "on",
+      "off",
+      "off",
+      "off",
       "on",
       "on",
       "on",
@@ -357,9 +357,9 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
-      "on",
+      "off",
+      "off",
+      "off",
       "on",
       "on",
       "on",
@@ -386,10 +386,10 @@
       "off",
       "off",
       "off",
-      "off",
-      "off",
-      "off",
-      "maybe",
+      "on",
+      "on",
+      "on",
+      "on",
       "on"
     ],
     "6.1": [
@@ -401,10 +401,10 @@
       "on",
       "off",
       "off",
-      "maybe",
-      "on",
-      "on",
-      "on",
+      "off",
+      "off",
+      "off",
+      "off",
       "on",
       "on",
       "on",
@@ -427,10 +427,10 @@
       "on",
       "off",
       "off",
-      "maybe",
-      "on",
-      "on",
-      "on",
+      "off",
+      "off",
+      "off",
+      "off",
       "on",
       "on",
       "on",
