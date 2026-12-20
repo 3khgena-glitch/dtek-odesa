@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20 18:57",
+  "date": "2026-12-20 22:04",
   "source": "https://raw.githubusercontent.com/Baskerville42/outage-data-ua/main/data/odesa.json",
   "groups": {
     "1.1": [
@@ -104,7 +104,7 @@
       "on",
       "on",
       "on",
-      "off"
+      "maybe"
     ],
     "2": [
       "on",
@@ -130,7 +130,7 @@
       "on",
       "on",
       "on",
-      "off"
+      "maybe"
     ],
     "2.2": [
       "on",
@@ -156,7 +156,7 @@
       "on",
       "on",
       "on",
-      "off"
+      "maybe"
     ],
     "3.1": [
       "on",
