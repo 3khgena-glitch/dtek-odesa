@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28 07:04",
+  "date": "2026-12-28 17:58",
   "source": "https://raw.githubusercontent.com/Baskerville42/outage-data-ua/main/data/odesa.json",
   "groups": {
     "1.1": [
@@ -23,10 +23,10 @@
       "on",
       "on",
       "on",
-      "off",
-      "off",
-      "off",
-      "off"
+      "on",
+      "on",
+      "on",
+      "on"
     ],
     "1": [
       "on",
@@ -49,10 +49,10 @@
       "on",
       "on",
       "on",
-      "off",
-      "off",
-      "off",
-      "off"
+      "on",
+      "on",
+      "on",
+      "on"
     ],
     "1.2": [
       "on",
@@ -75,10 +75,10 @@
       "on",
       "on",
       "on",
-      "off",
-      "off",
-      "off",
-      "off"
+      "on",
+      "on",
+      "on",
+      "on"
     ],
     "2.1": [
       "on",
@@ -177,7 +177,7 @@
       "on",
       "off",
       "off",
-      "maybe",
+      "on",
       "on",
       "on",
       "on",
@@ -203,7 +203,7 @@
       "on",
       "off",
       "off",
-      "maybe",
+      "on",
       "on",
       "on",
       "on",
@@ -229,7 +229,7 @@
       "on",
       "off",
       "off",
-      "maybe",
+      "on",
       "on",
       "on",
       "on",
@@ -333,9 +333,9 @@
       "on",
       "maybe",
       "off",
-      "off",
-      "off",
       "maybe",
+      "on",
+      "on",
       "on",
       "on",
       "on"
@@ -359,9 +359,9 @@
       "on",
       "maybe",
       "off",
-      "off",
-      "off",
       "maybe",
+      "on",
+      "on",
       "on",
       "on",
       "on"
@@ -385,9 +385,9 @@
       "on",
       "maybe",
       "off",
-      "off",
-      "off",
       "maybe",
+      "on",
+      "on",
       "on",
       "on",
       "on"
@@ -410,10 +410,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "off",
+      "maybe",
       "off",
       "maybe",
+      "on",
       "on",
       "on",
       "on"
@@ -436,10 +436,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "off",
+      "maybe",
       "off",
       "maybe",
+      "on",
       "on",
       "on",
       "on"
@@ -462,10 +462,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "off",
+      "maybe",
       "off",
       "maybe",
+      "on",
       "on",
       "on",
       "on"
