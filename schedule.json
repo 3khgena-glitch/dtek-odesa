@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29 08:38",
+  "date": "2026-12-29 16:51",
   "source": "https://raw.githubusercontent.com/Baskerville42/outage-data-ua/main/data/odesa.json",
   "groups": {
     "1.1": [
@@ -72,10 +72,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
-      "on",
-      "on",
+      "off",
+      "off",
+      "off",
+      "off",
       "on",
       "on",
       "on"
@@ -98,10 +98,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
-      "on",
-      "on",
+      "off",
+      "off",
+      "off",
+      "off",
       "on",
       "on",
       "on"
@@ -124,10 +124,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
-      "on",
-      "on",
+      "off",
+      "off",
+      "off",
+      "off",
       "on",
       "on",
       "on"
@@ -150,10 +150,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
-      "on",
-      "on",
+      "off",
+      "off",
+      "off",
+      "off",
       "on",
       "on",
       "on"
@@ -179,10 +179,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
-      "on",
-      "on"
+      "maybe",
+      "off",
+      "off",
+      "off"
     ],
     "3": [
       "on",
@@ -205,10 +205,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
-      "on",
-      "on"
+      "maybe",
+      "off",
+      "off",
+      "off"
     ],
     "3.2": [
       "on",
@@ -222,7 +222,7 @@
       "on",
       "on",
       "on",
-      "on",
+      "off",
       "on",
       "on",
       "on",
@@ -257,10 +257,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
-      "on",
-      "on"
+      "maybe",
+      "off",
+      "off",
+      "off"
     ],
     "4": [
       "on",
@@ -283,10 +283,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
-      "on",
-      "on"
+      "maybe",
+      "off",
+      "off",
+      "off"
     ],
     "4.2": [
       "on",
@@ -309,10 +309,10 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
-      "on",
-      "on"
+      "maybe",
+      "off",
+      "off",
+      "off"
     ],
     "5.1": [
       "on",
@@ -409,8 +409,8 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
+      "off",
+      "maybe",
       "on",
       "on",
       "on",
@@ -435,8 +435,8 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
+      "off",
+      "maybe",
       "on",
       "on",
       "on",
@@ -461,8 +461,8 @@
       "on",
       "on",
       "on",
-      "on",
-      "on",
+      "off",
+      "maybe",
       "on",
       "on",
       "on",
